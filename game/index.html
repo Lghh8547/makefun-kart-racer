@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>落日彎道 Sunset Bend — a kart racer</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="buttons">
+    <button id="btn-start" type="button">▶ 開始比賽</button>
+    <button id="btn-restart" type="button">↻ 重新開始</button>
+    <button id="btn-pause" type="button">⏸ 暫停</button>
+    <button id="btn-mute" type="button">🔊 音效</button>
+  </div>
+  <div id="help">方向鍵 / WASD 駕駛 · Space 甩尾 · E 用道具 · R 重開 · P 暫停 · M 靜音</div>
+  <div id="selftest-result"></div></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
